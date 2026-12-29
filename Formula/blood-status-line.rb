@@ -1,12 +1,13 @@
 class BloodStatusLine < Formula
   desc "Show context usage, Git changes and rate limits in Claude Code and Codex CLI"
   homepage "https://github.com/danibram/blood-status-line"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/danibram/blood-status-line/releases/download/v0.1.0/blood-status-line-0.1.0-macos-arm64.tar.gz"
-    sha256 "85b0943bcc9a41b279558089b51c3559a6a2dbf9c5fa2379a6b7e9d25318744f"
+    on_arm do
+      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.0/blood-status-line-0.1.0-macos-arm64.tar.gz"
+      sha256 "85b0943bcc9a41b279558089b51c3559a6a2dbf9c5fa2379a6b7e9d25318744f"
+    end
 
     depends_on arch: :arm64
     depends_on macos: :sequoia
