@@ -5,8 +5,8 @@ class BloodStatusLine < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.0/blood-status-line-0.1.0-macos-arm64.tar.gz"
-      sha256 "85b0943bcc9a41b279558089b51c3559a6a2dbf9c5fa2379a6b7e9d25318744f"
+      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.1/blood-status-line-0.1.1-macos-arm64.tar.gz"
+      sha256 "02ce5fe0037182aa5ef99fbc7e1ed39df0a3c03c0a01c07d8243cb514886ece4"
     end
 
     depends_on arch: :arm64
@@ -15,13 +15,13 @@ class BloodStatusLine < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.0/blood-status-line-0.1.0-linux-arm64.tar.gz"
-      sha256 "6b1b3408e868f75a4e138677010d2478c640c5a974111fed3672543aaf8e5fee"
+      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.1/blood-status-line-0.1.1-linux-arm64.tar.gz"
+      sha256 "03caa05d5749d808c1ceaa1b8e03ddf19fe4819164668e7e47a8aea4bfdcdb24"
     end
 
     on_intel do
-      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.0/blood-status-line-0.1.0-linux-x86_64.tar.gz"
-      sha256 "e99543c53cf3a6a644a289c19e4fe5f8f9b83c82d8c8fc29aca6e56728b17eeb"
+      url "https://github.com/danibram/blood-status-line/releases/download/v0.1.1/blood-status-line-0.1.1-linux-x86_64.tar.gz"
+      sha256 "ee76d1f5c217cdec46232f7378b3e69cd87fb73cdad15bdcb9ad006b9ea4dd09"
     end
   end
 
